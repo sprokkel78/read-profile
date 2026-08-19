@@ -1,4 +1,4 @@
-# read-profile -> Bart Janssen (sprokkel78)
+# read-profile -> Bart (sprokkel78)
 
 NEW ACCOUNT (BACKUP): https://github.com/gtoyman/new-account
 
